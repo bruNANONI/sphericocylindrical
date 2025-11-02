@@ -1,0 +1,25 @@
+{
+    "name": "Michael Price",
+    "age": 17,
+    "address": {
+        "street": "Adam Stravenue",
+        "city": "Tinabury",
+        "state": "Idaho",
+        "zip": "28039"
+    },
+    "contact": {
+        "phone": "001-795-449-1752x0654",
+        "servicePhone": "800692369"
+    },
+    "birthday": "2008-22-07",
+    "ip": "8.161.97.149",
+    "foo": "bar",
+    "profile": {
+        "about": "Take decade shoulder they box role. Fill hold enjoy bad speak.\nFormer actually whether ground society show area. Political its computer read health song.",
+        "bio": "Including significant new during. Last society it seem.\nSystem hot his decision. Visit face seek assume either answer."
+    },
+    "currency": [
+        "HTG",
+        "Haitian gourde"
+    ]
+}
