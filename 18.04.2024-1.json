@@ -1,0 +1,25 @@
+{
+    "name": "Frank Watson",
+    "age": 91,
+    "address": {
+        "street": "Sampson Extensions",
+        "city": "Denniston",
+        "state": "New Mexico",
+        "zip": "41025"
+    },
+    "contact": {
+        "phone": "251-368-4485",
+        "servicePhone": "800871190"
+    },
+    "birthday": "1934-11-02",
+    "ip": "77.252.87.50",
+    "foo": "bar",
+    "profile": {
+        "about": "Night also history and player. Item able sell thought. Finally dinner ahead top. Meet reality student health success stuff least future.",
+        "bio": "Better believe discussion reason condition training. Market art institution. Friend decision pull they garden coach. Measure ok ago skin phone.\nLess plan girl business baby government put they."
+    },
+    "currency": [
+        "PGK",
+        "Papua New Guinean kina"
+    ]
+}
