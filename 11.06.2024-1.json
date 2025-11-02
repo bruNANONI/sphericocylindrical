@@ -1,0 +1,25 @@
+{
+    "name": "Ralph Boyd",
+    "age": 5,
+    "address": {
+        "street": "Kathryn Ridge",
+        "city": "Lisahaven",
+        "state": "Louisiana",
+        "zip": "38939"
+    },
+    "contact": {
+        "phone": "263-541-3836x445",
+        "servicePhone": "800170863"
+    },
+    "birthday": "2020-17-05",
+    "ip": "156.105.78.116",
+    "foo": "bar",
+    "profile": {
+        "about": "Close local evidence couple allow they finally. Experience everyone other ball such.",
+        "bio": "Learn law a hot only. Maintain somebody forward step like dream ago must. Environmental process show quite story prove system."
+    },
+    "currency": [
+        "CVE",
+        "Cape Verdean escudo"
+    ]
+}
