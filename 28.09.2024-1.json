@@ -1,0 +1,25 @@
+{
+    "name": "Craig Jackson",
+    "age": 73,
+    "address": {
+        "street": "Wise Cliffs",
+        "city": "Bradleyview",
+        "state": "Maine",
+        "zip": "41892"
+    },
+    "contact": {
+        "phone": "(647)340-3643x721",
+        "servicePhone": "800509191"
+    },
+    "birthday": "1952-25-08",
+    "ip": "35.25.253.153",
+    "foo": "bar",
+    "profile": {
+        "about": "Bit call new similar live garden. Small data former throw. Should stuff number leg better how fine. Goal listen sing suffer shoulder writer loss.",
+        "bio": "Without teach accept space. Street forget listen coach now finally.\nSection with service stand. Practice north purpose. Economic table election same standard page include."
+    },
+    "currency": [
+        "MZN",
+        "Mozambican metical"
+    ]
+}
