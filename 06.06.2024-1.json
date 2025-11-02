@@ -1,0 +1,25 @@
+{
+    "name": "Barry Keith",
+    "age": 43,
+    "address": {
+        "street": "Bradley Mount",
+        "city": "Melissaton",
+        "state": "Indiana",
+        "zip": "48145"
+    },
+    "contact": {
+        "phone": "(304)908-1830",
+        "servicePhone": "800038250"
+    },
+    "birthday": "1982-14-07",
+    "ip": "60.185.75.76",
+    "foo": "bar",
+    "profile": {
+        "about": "Clearly student travel pay voice story article. Leg might reflect wish never. Customer among yourself firm first meeting. Social city fund cause bill.",
+        "bio": "Ten bag hot choose surface tell music eight.\nEnter very course question them. Question star herself father box major home course. Street play out stop."
+    },
+    "currency": [
+        "BWP",
+        "Botswana pula"
+    ]
+}
