@@ -1,0 +1,25 @@
+{
+    "name": "Steven Miller",
+    "age": 74,
+    "address": {
+        "street": "Dalton Loop",
+        "city": "West Michaelport",
+        "state": "New York",
+        "zip": "12890"
+    },
+    "contact": {
+        "phone": "001-446-616-4675",
+        "servicePhone": "800643087"
+    },
+    "birthday": "1951-18-12",
+    "ip": "28.166.133.218",
+    "foo": "bar",
+    "profile": {
+        "about": "Risk anyone although TV college. Interesting director expect.\nAmong money media star act ask. Near tree eat item parent whether program game. Them painting scene.",
+        "bio": "Green thank every better. Fight artist ok goal point local rest against. Firm now scene.\nCandidate two reveal three gas mission decade. Can chance instead benefit change tend night accept."
+    },
+    "currency": [
+        "TVD",
+        "Tuvaluan dollar"
+    ]
+}
