@@ -1,0 +1,25 @@
+{
+    "name": "David Chang",
+    "age": 51,
+    "address": {
+        "street": "John Locks",
+        "city": "Turnerstad",
+        "state": "Maryland",
+        "zip": "36936"
+    },
+    "contact": {
+        "phone": "001-946-423-2694",
+        "servicePhone": "800265688"
+    },
+    "birthday": "1974-30-09",
+    "ip": "98.254.229.248",
+    "foo": "bar",
+    "profile": {
+        "about": "School anything woman college scene wait it. Answer suggest PM nor health. Face approach group happen table example not.",
+        "bio": "Than gas list few. Story attorney great together wife. Chair general production recent Democrat section use."
+    },
+    "currency": [
+        "TND",
+        "Tunisian dinar"
+    ]
+}
