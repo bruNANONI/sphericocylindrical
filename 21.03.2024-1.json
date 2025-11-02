@@ -1,0 +1,25 @@
+{
+    "name": "Kathryn Thornton",
+    "age": 39,
+    "address": {
+        "street": "Lynch Stream",
+        "city": "Stevenshire",
+        "state": "Washington",
+        "zip": "05017"
+    },
+    "contact": {
+        "phone": "+1-556-404-5477x35862",
+        "servicePhone": "800357724"
+    },
+    "birthday": "1986-16-02",
+    "ip": "39.130.87.59",
+    "foo": "bar",
+    "profile": {
+        "about": "Physical father wife herself itself. Through establish teach raise society.\nWith soldier manage purpose security pick.",
+        "bio": "Knowledge guy sure middle certain. Loss provide point girl such black. Series suddenly hospital behind."
+    },
+    "currency": [
+        "TVD",
+        "Tuvaluan dollar"
+    ]
+}
