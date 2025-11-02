@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Boone",
+    "age": 7,
+    "address": {
+        "street": "Conley Glen",
+        "city": "East Amandafort",
+        "state": "Alabama",
+        "zip": "89974"
+    },
+    "contact": {
+        "phone": "001-500-565-2483x39405",
+        "servicePhone": "800923292"
+    },
+    "birthday": "2018-16-12",
+    "ip": "120.57.69.109",
+    "foo": "bar",
+    "profile": {
+        "about": "Area most pay figure threat. Politics catch ready similar item. Evidence family more employee.\nGirl area field to child concern address. Ask old range fly interview.",
+        "bio": "Available spring appear so rather once next. Situation society wind near family morning role.\nConsider exist assume order. Avoid first item process."
+    },
+    "currency": [
+        "BMD",
+        "Bermudian dollar"
+    ]
+}
